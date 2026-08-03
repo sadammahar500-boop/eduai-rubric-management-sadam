@@ -1,0 +1,32 @@
+{
+    "assignment": "assigment 4",
+    "course": "Python Programming",
+    "total_marks": 100,
+    "status": "Approved",
+    "criteria": [
+        {
+            "Criterion": "Concept Understanding",
+            "Description": "Student understands the main concepts.",
+            "Weight (%)": 30,
+            "Max Marks": 30.0
+        },
+        {
+            "Criterion": "Implementation",
+            "Description": "Solution is correctly implemented.",
+            "Weight (%)": 35,
+            "Max Marks": 35.0
+        },
+        {
+            "Criterion": "Code Quality",
+            "Description": "Code is clean and properly structured.",
+            "Weight (%)": 20,
+            "Max Marks": 20.0
+        },
+        {
+            "Criterion": "Documentation",
+            "Description": "Required explanation and comments are provided.",
+            "Weight (%)": 15,
+            "Max Marks": 15.0
+        }
+    ]
+}

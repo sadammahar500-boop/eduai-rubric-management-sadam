@@ -1,0 +1,35 @@
+{
+    "assignment": "777",
+    "course": "Data Science",
+    "result_status": "Pass",
+    "instructor_notes": "",
+    "final_score": 80.0,
+    "total_marks": 100.0,
+    "percentage": 80.0,
+    "criteria": [
+        {
+            "Criterion": "Concept Understanding",
+            "Max Marks": 30.0,
+            "AI Score": 24.0,
+            "AI Feedback": "Student ne Concept Understanding mein acha performance show kiya hai."
+        },
+        {
+            "Criterion": "Implementation",
+            "Max Marks": 35.0,
+            "AI Score": 28.0,
+            "AI Feedback": "Student ne Implementation mein acha performance show kiya hai."
+        },
+        {
+            "Criterion": "Code Quality",
+            "Max Marks": 20.0,
+            "AI Score": 16.0,
+            "AI Feedback": "Student ne Code Quality mein acha performance show kiya hai."
+        },
+        {
+            "Criterion": "Documentation",
+            "Max Marks": 15.0,
+            "AI Score": 12.0,
+            "AI Feedback": "Student ne Documentation mein acha performance show kiya hai."
+        }
+    ]
+}

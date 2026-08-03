@@ -1,0 +1,36 @@
+{
+    "assignment": "2021",
+    "course": "Artificial Intelligence",
+    "submission_file": "C:\\Users\\mari2\\Desktop\\rubric_evaluation_ui\\uploads\\submissions\\assigment 9 naseem_20260701_093205.pdf",
+    "result_status": "Pass",
+    "instructor_notes": "improve english speliing\n",
+    "final_score": 80.0,
+    "total_marks": 100.0,
+    "percentage": 80.0,
+    "criteria": [
+        {
+            "Criterion": "Concept Understanding",
+            "Max Marks": 30.0,
+            "AI Score": 24.0,
+            "AI Feedback": "The student performed well in Concept Understanding."
+        },
+        {
+            "Criterion": "Implementation",
+            "Max Marks": 35.0,
+            "AI Score": 28.0,
+            "AI Feedback": "The student performed well in Implementation."
+        },
+        {
+            "Criterion": "Code Quality",
+            "Max Marks": 20.0,
+            "AI Score": 16.0,
+            "AI Feedback": "The student performed well in Code Quality."
+        },
+        {
+            "Criterion": "Documentation",
+            "Max Marks": 15.0,
+            "AI Score": 12.0,
+            "AI Feedback": "The student performed well in Documentation."
+        }
+    ]
+}
