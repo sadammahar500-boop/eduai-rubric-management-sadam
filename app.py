@@ -10,10 +10,10 @@ import streamlit as st
 # =========================================================
 
 INSTRUCTOR_USERNAME = "instructor"
-INSTRUCTOR_PASSWORD = "NASEEM777"
+INSTRUCTOR_PASSWORD = "12345"
 
 
-STUDENT_PASSWORD = "salman123"
+STUDENT_PASSWORD = "12345"
 
 
 
